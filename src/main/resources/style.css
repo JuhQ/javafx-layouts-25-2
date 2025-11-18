@@ -1,0 +1,5 @@
+.button {
+    -fx-background-color: rgb(131, 179, 19);
+    -fx-text-fill: #ffffff;
+    -fx-min-width: 20em;
+}
